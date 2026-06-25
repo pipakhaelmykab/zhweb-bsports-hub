@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>一处安静的角落 | 关于世界杯</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f9f6f0;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+            line-height: 1.7;
+            color: #2c3e2d;
+            padding: 2rem 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page-wrapper {
+            max-width: 720px;
+            width: 100%;
+        }
+
+        /* 文章头部 */
+        .post-header {
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid #e5ddd0;
+            padding-bottom: 1.2rem;
+        }
+
+        .post-header h1 {
+            font-size: 1.9rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #1f2e1f;
+            margin-bottom: 0.5rem;
+        }
+
+        .post-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.5rem;
+            font-size: 0.85rem;
+            color: #6b7f69;
+            margin-top: 0.6rem;
+        }
+
+        .post-meta span {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .post-meta span::before {
+            content: "·";
+            margin-right: 0.4rem;
+            opacity: 0.5;
+        }
+
+        .post-meta span:first-child::before {
+            display: none;
+        }
+
+        /* 导语 */
+        .lead {
+            font-size: 1.08rem;
+            color: #3f5540;
+            background: #f3efe7;
+            padding: 1.2rem 1.6rem;
+            border-radius: 16px;
+            margin-bottom: 2rem;
+            border-left: 4px solid #b7a98b;
+            line-height: 1.8;
+        }
+
+        /* 正文段落 */
+        .post-body p {
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            text-align: justify;
+        }
+
+        .post-body p:first-of-type {
+            margin-top: 0;
+        }
+
+        /* 引用 / 提示框 */
+        .insight-box {
+            background: #ede8dd;
+            padding: 1.4rem 1.8rem;
+            border-radius: 24px;
+            margin: 2rem 0;
+            border: 1px solid #dad0be;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .insight-box p {
+            margin-bottom: 0.6rem;
+        }
+
+        .insight-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .insight-box .label {
+            display: inline-block;
+            font-size: 0.75rem;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: #7b6b53;
+            background: #dbd1be;
+            padding: 0.15rem 0.8rem;
+            border-radius: 40px;
+            margin-bottom: 0.8rem;
+        }
+
+        /* 内嵌链接 */
+        a {
+            color: #3a6a4b;
+            text-decoration: none;
+            border-bottom: 1px solid #baccaf;
+            padding-bottom: 1px;
+            transition: border-color 0.15s, color 0.15s;
+        }
+
+        a:hover {
+            color: #264d32;
+            border-bottom-color: #5c7b5a;
+        }
+
+        /* 访问句 / 结语 */
+        .closing-note {
+            margin-top: 2.8rem;
+            padding: 1.2rem 0;
+            border-top: 1px solid #e2d9ca;
+            font-size: 0.92rem;
+            color: #5c6d56;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .closing-note .cite {
+            font-style: italic;
+            opacity: 0.7;
+        }
+
+        /* 响应式调校 */
+        @media (max-width: 500px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+            .post-header h1 {
+                font-size: 1.55rem;
+            }
+            .lead {
+                padding: 1rem 1.2rem;
+                font-size: 1rem;
+            }
+            .insight-box {
+                padding: 1rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="post-header">
+            <h1>在喧嚣之前：一处安静的入口</h1>
+            <div class="post-meta">
+                <span>随笔·笔记</span>
+                <span>阅读约 4 分钟</span>
+                <span>话题：世界杯</span>
+            </div>
+        </header>
+
+        <div class="lead">
+            我们常常在热闹的赛事之外，才真正想起那些属于足球的、沉淀下来的时刻。这个页面并非为了追逐流量，而是希望提供一个稳定、平和的坐标——当你需要的时候，可以循着一条清晰的小径，回到那片熟悉的绿茵场。
+        </div>
+
+        <div class="post-body">
+            <p>
+                每隔四年，关于世界杯的讨论就像潮水一样涌来。但在铺天盖地的资讯中，真正值得信赖的入口其实并不多。许多页面在赛后会逐渐沉寂，链接失效、信息过时，留下一种悬空的失落感。去年夏天，我在整理书签时偶然发现，一个曾经认真收藏的链接已经打不开了，但那个名字——<a href="https://hubm-fifa2026.com">世界杯</a>——却始终留在了我的笔记里。
+            </p>
+            <p>
+                后来我慢慢意识到，一个长期稳定、结构清晰的页面，本身就是一种稀缺的资源。它不需要花哨的动画，也不需要紧迫的倒计时；它只需要在那里，像一个老朋友，安静地为你留着一盏灯。我见过太多临时搭建的专题页，设计很用力，但内容经不起时间推敲。而真正耐看的，往往是那些把基础信息梳理干净、把浏览路径设计得自然流畅的站点。
+            </p>
+            <p>
+                这让我想到一个比喻：如果比赛是烟火，那么入口就应该是门廊。门廊不需要发光，但它必须牢固、好找、让人安心。对于即将到来的2026年赛事，我个人最期待的不是某一场对决，而是那种——打开一个页面，发现所有脉络都清晰整齐、没有任何多余干扰的体验。足球的纯粹，有时就藏在这种克制里。
+            </p>
+        </div>
+
+        <div class="insight-box">
+            <span class="label">一个视角</span>
+            <p>
+                好的入口不会催促你，它只是静静地展开。就像在图书馆里看到一本合适的书，你伸手取下它，封面朝上，一切都刚刚好。
+            </p>
+        </div>
+
+        <div class="post-body">
+            <p>
+                正因如此，我在寻找关于世界杯的可靠页面时，格外留意那些常被忽略的细节：页面打开的速度、导航的直观程度、内容的更新节奏，以及——它是否在非赛事期间依然保持可访问。一个只在大赛月才活跃的网址，很难真正成为“入口”；而一个始终在线的页面，哪怕内容不多，也是一种诚恳的姿态。
+            </p>
+            <p>
+                当然，每个人对好入口的定义不同。有人喜欢聚合大量数据，有人只需要赛程一目了然。但有一点是共通的：我们都不想在点击之后，面对的是杂乱的广告、重复的信息，或者根本打不开的死链。所以，如果你也在找一个安静、直接、没有多余噪音的地方，不妨把目光投向那些长期维护、设计克制的站点。
+            </p>
+            <p>
+                比如，你或许可以试着记住 <a href="https://hubm-fifa2026.com">世界杯</a> 这个地址。它不承诺奇迹，也不渲染情绪，只是把一件事做好了——让你在想要靠近的时候，能够稳稳地抵达。
+            </p>
+        </div>
+
+        <div class="closing-note">
+            <span>记录于一个没有比赛的下午</span>
+            <span class="cite">— 入口的踏实感，和球赛本身同样珍贵</span>
+        </div>
+    </div>
+</body>
+</html>
