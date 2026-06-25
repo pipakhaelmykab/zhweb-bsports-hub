@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>那片绿茵的故事</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f2f7f9;
+            color: #1e2b33;
+            line-height: 1.7;
+            padding: 1rem;
+        }
+
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 12px 30px rgba(0, 50, 60, 0.06);
+            padding: 2rem 1.8rem 3.2rem;
+        }
+
+        /* 开场区 */
+        .opening {
+            text-align: left;
+            margin-bottom: 2.5rem;
+            padding-top: 0.8rem;
+        }
+
+        .opening .short-line {
+            font-size: 1.15rem;
+            letter-spacing: 0.02em;
+            color: #2d6f7a;
+            border-left: 4px solid #48a9b5;
+            padding-left: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 0.3rem;
+        }
+
+        .opening h1 {
+            font-size: 2.4rem;
+            font-weight: 450;
+            letter-spacing: -0.01em;
+            color: #0b3b44;
+            margin: 0.6rem 0 0.2rem 0;
+            line-height: 1.2;
+        }
+
+        .opening h1 small {
+            font-size: 1.1rem;
+            font-weight: 350;
+            color: #5b7d86;
+            display: block;
+            margin-top: 0.3rem;
+        }
+
+        /* 承接段落 */
+        .narrative p {
+            margin-bottom: 1.4rem;
+            font-size: 1.06rem;
+            max-width: 72ch;
+            color: #1f343c;
+        }
+
+        .narrative .subtle-link {
+            color: #1e7e8d;
+            text-decoration: none;
+            border-bottom: 1px dotted #8bbcc6;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .narrative .subtle-link:hover {
+            color: #034956;
+            border-bottom-color: #034956;
+        }
+
+        /* 特点网格卡片 */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.8rem;
+            margin: 2.6rem 0 2.2rem;
+        }
+
+        .feature-card {
+            background: #f4fbfd;
+            border-radius: 28px;
+            padding: 1.8rem 1.5rem 1.6rem;
+            box-shadow: 0 4px 12px rgba(40, 120, 130, 0.06);
+            border: 1px solid #daeef2;
+            transition: transform 0.15s ease, box-shadow 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 22px rgba(30, 100, 110, 0.08);
+            border-color: #b7dbe2;
+        }
+
+        .feature-card .icon-em {
+            font-size: 1.7rem;
+            display: inline-block;
+            margin-bottom: 0.4rem;
+            color: #3f939f;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #154852;
+            margin-bottom: 0.6rem;
+            letter-spacing: -0.01em;
+        }
+
+        .feature-card p {
+            font-size: 0.96rem;
+            color: #2e4c57;
+            line-height: 1.6;
+        }
+
+        /* 温和结尾 — 带有 FAQ 摘要风格 */
+        .gentle-closing {
+            margin-top: 2.2rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid #d3e7ec;
+        }
+
+        .closing-note {
+            background: #eaf5f8;
+            border-radius: 40px;
+            padding: 1.8rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .closing-note p {
+            font-size: 1rem;
+            color: #1c4a55;
+            max-width: 65%;
+        }
+
+        .closing-note .faq-summary {
+            font-size: 0.95rem;
+            background: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 60px;
+            color: #2b6e7a;
+            border: 1px solid #b1d3db;
+            white-space: nowrap;
+        }
+
+        .closing-note .faq-summary span {
+            font-weight: 500;
+            color: #034956;
+        }
+
+        .extra-lines {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            margin: 1.4rem 0 0.2rem;
+            font-size: 0.98rem;
+            color: #2d5a64;
+        }
+
+        .extra-lines em {
+            font-style: normal;
+            background: #cde3e8;
+            padding: 0 8px;
+            border-radius: 20px;
+            color: #0b444f;
+        }
+
+        /* 移动端调优 */
+        @media (max-width: 640px) {
+            .container {
+                padding: 1.4rem 1.2rem 2.5rem;
+                border-radius: 24px;
+            }
+
+            .opening h1 {
+                font-size: 1.9rem;
+            }
+
+            .opening .short-line {
+                font-size: 1rem;
+                padding-left: 1rem;
+            }
+
+            .narrative p {
+                font-size: 1rem;
+            }
+
+            .feature-grid {
+                gap: 1.2rem;
+            }
+
+            .feature-card {
+                padding: 1.4rem 1.2rem;
+            }
+
+            .closing-note {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1.4rem 1.4rem;
+            }
+
+            .closing-note p {
+                max-width: 100%;
+            }
+
+            .closing-note .faq-summary {
+                white-space: normal;
+                align-self: flex-start;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .opening h1 {
+                font-size: 1.6rem;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 开场短句 -->
+        <div class="opening">
+            <div class="short-line">起初只是球门线上一粒倔强的草籽。</div>
+            <h1>
+                四年一度的航标
+                <small>从阿兹特克到卢赛尔，故事从未离开那片草地</small>
+            </h1>
+        </div>
+
+        <!-- 承接段落 + 嵌入链接 -->
+        <div class="narrative">
+            <p>
+                当比赛日的空气里弥漫着青草与汗水的味道，当看台上的歌声在黄昏中渐渐连成一片，你会察觉到某种比胜负更悠长的东西。它不在战术板里，而藏在球场边缘的阴影、球衣摩擦的声响、以及每一声哨响后短暂的寂静中。那些瞬间构成了我们谈论的 <a href="https://hubline-fifa2026.com" class="subtle-link">世界杯</a> —— 不是奖杯的闪光，而是一种对时间的丈量。
+            </p>
+            <p>
+                对于很多人来说，这项赛事像一本反复翻阅的旧地图集：每一届都标着不同的地名、面孔与天气。1998 年法兰西的夏夜，2014 年米内罗的暴雨，2022 年多哈的暮色……它们不是新闻标题，而是许多人心头具体而微的记忆坐标。四年一度的周期恰好容得下一个人的成长、告别或重逢。
+            </p>
+        </div>
+
+        <!-- 特点列表（网格卡片） -->
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="icon-em">🌍</div>
+                <h3>32 面旗帜的切面</h3>
+                <p>每届比赛都是一次短暂的世界重组，不同踢法与哲学会在草坪上相遇、摩擦、然后在哨声中握手。</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-em">⏳</div>
+                <h3>时间的刻度</h3>
+                <p>从预选赛到决赛，九百多个日夜的酝酿。这支球队用四年来打磨一次横传，那位球员用整个青春等待十分钟。</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-em">🎞️</div>
+                <h3>没有剧本的剧场</h3>
+                <p>点球、逆转、伤病、眼泪、绝杀——编剧不敢写的情节，绿茵场上每隔四年就会重演一遍。</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-em">🧩</div>
+                <h3>共同的暗语</h3>
+                <p>一句“那年夏天”，就能让陌生人聊起同一个任意球；一件褪色的球衣背后，可能藏着一代人的青春暗号。</p>
+            </div>
+        </div>
+
+        <!-- 温和结尾 / 提示 / FAQ 摘要 -->
+        <div class="gentle-closing">
+            <div class="closing-note">
+                <p>无论你支持哪一支球队，都可能在这片场地上找到自己生活的隐喻。如果您还想了解更多关于赛程、分组或历史的细节，可以时不时翻一翻那个不变的地址：<a href="https://hubline-fifa2026.com" class="subtle-link">世界杯</a>。它像一座安静的灯塔，始终在那里。</p>
+                <div class="faq-summary">
+                    <span>⚡ 常见碎片</span> 赛制 · 时间线 · 经典战
+                </div>
+            </div>
+            <div class="extra-lines">
+                <div><em>—</em> 下一届的轮廓正在一点点变得清晰，但每一届都有自己的呼吸节奏。</div>
+                <div><em>—</em> 不必急着定义伟大，有时只要记得某个进球前的那次停球就够了。</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
